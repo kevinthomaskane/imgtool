@@ -274,6 +274,11 @@ cd imgtool
 ./imgtool.sh --dimensions test-image.jpg
 ```
 
+
+## Author
+
+Created by Kevin Kane of [10xDev](https://10xdev.io)
+
 ## 📄 License
 
 This project is open source and available under the MIT License.
